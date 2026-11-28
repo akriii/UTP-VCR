@@ -1,7 +1,5 @@
 # UTP VCR - SYSTEM DOCUMENTATION
 
-#### REMINDER: THIS IS THE MAIN BRANCH OF THE PROJECT WHICH ISN'T THE LATEST PROGRESS. TO VIEW THE LATEST PROGRESS, OPEN BRANCH.
-
 ## 1. INTRODUCTION
 The UTP VCR is a specialized web application built to digitize the vendor code requisition process. It facilitates secure document submission by vendors (Students, External Appointments) and multi-level verification by UTP Administrators.
 
